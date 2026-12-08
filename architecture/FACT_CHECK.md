@@ -26,6 +26,10 @@ The desk research (28 Sep 2026) was checked against official sources before its 
 - **Loneliness figure** now quoted exactly: about a third often or always felt lonely *or bored* (Nuffic, 2021–22).
 - **CAK letter** is now a step for every student, because study-only students can also receive a letter (sometimes in error) and must still act within three months.
 
+## Replaced estimate (8 Dec 2026)
+
+- **GP registration step:** the line "We estimate about 1 in 3 newcomer international students has no GP" had no source. It now reads: in 2022, more than 1 in 4 people who had moved to the Netherlands in the previous year were not registered with a GP. Source: Klein, Reuser, Polder & Salm, *Who is missing out on GP enrolment?* (Research Square preprint, 2026, [doi:10.21203/rs.3.rs-9789066/v1](https://doi.org/10.21203/rs.3.rs-9789066/v1)), descriptive results for 2022: non-enrolment among recent migrants 26.9%, national average about 2%. It covers all recent arrivals, not students only, and is not yet peer reviewed.
+
 ## Not re-verified (kept from the desk research, still marked 28 Sep 2026)
 
 - Bank BSN deadline of 90–120 days (sources: EUR, UvA). The app tells students to check their own bank.
