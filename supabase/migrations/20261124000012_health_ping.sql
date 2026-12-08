@@ -26,6 +26,10 @@ declare
   v_ok  boolean;
 begin
   -- Late-bound on purpose: vault and net exist on Supabase, not on a plain test database.
+  -- Without the vault view (plain Postgres, e.g. CI) there is nothing to ping: do nothing.
+  if to_regclass('vault.decrypted_secrets') is null then
+    return;
+  end if;
   execute $q$select decrypted_secret from vault.decrypted_secrets where name = 'health_ping_url' limit 1$q$
      into v_url;
   if v_url is null or v_url = '' then
